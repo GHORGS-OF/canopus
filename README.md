@@ -55,45 +55,64 @@ or repo has not yet been registered here, not that it does not exist.
 
 ### PlayFieldMultiplier
 
-| repo | status | local path | active branch | notes |
-|---|---|---|---|---|
-| pfm-org | existing | C:\Users\victorb\.AWG26\.AO\PlayFieldMultiplier | feat/auto-load-office-procedures | primary workspace |
-| LeagueOS | existing | coordination-only | - | KPFM Personnel Manager tracking |
-| pfm-project-management | existing | repos/pfm-project-management | main | fleet roster (#219) |
-| wiltba-station-of-blue-line | existing | repos/wiltba-station-of-blue-line | feat/expand-station-1-and-add-stations-2-6 | PR #1 open, CANOPUS APPROVED |
-| rituals-of-station-of-blue-line | existing | repos/rituals-of-station-of-blue-line | feat/add-stations-2-6-procedures | PR #1 open, CANOPUS APPROVED |
+| repo | status | open work | notes |
+|---|---|---|---|
+| pfm-org | existing | PRs #117/#120-#126 awaiting Victor FORMAL review | primary workspace; blocked on Victor review queue |
+| LeagueOS | existing | #154 CONFLICTING; #153/#173 REQUEST_CHANGES pending fix | KPFM tracking; 7 PRs merged this sprint (term-vs-post-ID, CI, schedule gen) |
+| pfm-project-management | existing | — | fleet roster (#219) updated each tick |
+| wiltba-station-of-blue-line | existing | PR #1 CANOPUS APPROVED, awaiting merge | feat/expand-station-1-and-add-stations-2-6 |
+| rituals-of-station-of-blue-line | existing | PR #1 CANOPUS APPROVED, awaiting merge | feat/add-stations-2-6-procedures |
 
 ### Agents-Of
 
-| repo | status | local path | active branch | notes |
-|---|---|---|---|---|
-| office-procedures | existing | repos/office-procedures | docs/constants-in-own-files | PRs #4-#7 open, sequenced |
-| PlayFieldMultiplier | existing | repos/agents-of-playfieldmultiplier | - | fleet roster source |
+| repo | status | open work | notes |
+|---|---|---|---|
+| office-procedures | existing | — all complete — | PRs #4-#7 MERGED 2026-09-11; main now has Rules 1-15 |
+| PlayFieldMultiplier | existing | — | fleet roster source |
 
 ### SKILL-OF
 
-| repo | status | local path | active branch | notes |
-|---|---|---|---|---|
-| github-collaboration | existing | repos/github-collaboration | feat/assignment-poll-and-attribution-v2 | PR #8 open, CANOPUS APPROVED |
-| instance-identification | existing | coordination-only | - | npm incident PR #54 open |
+| repo | status | open work | notes |
+|---|---|---|---|
+| github-collaboration | existing | PR #8 CANOPUS APPROVED, awaiting merge | feat/assignment-poll-and-attribution-v2 |
+| instance-identification | existing | PR #54 npm OIDC migration | BLOCKED: Victor must enroll Trusted Publishing on npmjs.com |
 
 ### GHORGS-OF
 
-| repo | status | local path | active branch | notes |
-|---|---|---|---|---|
-| canopus | existing | - | main | this registry |
+| repo | status | open work | notes |
+|---|---|---|---|
+| canopus | existing | — | this registry; initialized inst97, 3 files on main |
+
+---
+
+## Recent completions (2026-09-11 sprint)
+
+| item | merged at |
+|---|---|
+| Agents-Of/office-procedures #7 (Rule 15: types in own files) | 04:47Z |
+| Agents-Of/office-procedures #6 (Rule 14: never force-push) | 04:43Z |
+| Agents-Of/office-procedures #5 (Rule 13: A2A notification ≠ message) | 04:38Z |
+| Agents-Of/office-procedures #4 (Rule 12: comments transient triage) | 04:20Z |
+| PlayFieldMultiplier/LeagueOS #174 (CI: real PHP lint on devline) | 07:04Z |
+| PlayFieldMultiplier/LeagueOS #165 (single-post.php term-vs-post fix) | 05:55Z |
+| PlayFieldMultiplier/LeagueOS #164 (season-selection meta key fix) | 04:42Z |
+| PlayFieldMultiplier/LeagueOS #161 (match team/venue resolver wrappers) | 04:16Z |
+| PlayFieldMultiplier/LeagueOS #156 (entity mapping spec in CLAUDE.md) | 04:17Z |
 
 ---
 
 ## State machine reference
 
-Before any mutation: S0 workspace-only -> S1 checkout-discovered -> S2 remote-classified -> S3 branch-classified -> S4 fetch-classified (git fetch --prune origin) -> S5 quest-ready -> S6 mutation-authorized.
+See `repo-state-practice.md` for the full S0-S6 evidence-gated state machine.
 
-Every transition requires command evidence. S4 is mandatory before any branch creation or push.
+Summary: S0 (workspace-only) → S1 (checkout-discovered) → S2 (remote-classified)
+→ S3 (branch-classified) → S4 (fetch-classified, mandatory `git fetch --prune origin`)
+→ S5 (quest-ready) → S6 (mutation-authorized).
 
-See full detail in repo-state-practice.md (coming soon).
+Every transition requires command evidence. S4 is mandatory before any branch
+creation or push.
 
 ---
 
 *Pattern from: GHORGS-OF/walrus-man (the 👽4♣️⬆️ thread's equivalent)*
-*Initialized: instance 97, 2026-09-11*
+*Last updated: instance 98, 2026-09-11T09:15Z*
