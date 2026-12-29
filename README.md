@@ -57,7 +57,7 @@ or repo has not yet been registered here, not that it does not exist.
 
 | repo | status | open work | notes |
 |---|---|---|---|
-| pfm-org | existing | PRs #117/#120-#126 awaiting Victor FORMAL review | primary workspace; blocked on Victor review queue |
+| pfm-org | existing | PRs #117/#120-#126 awaiting owner FORMAL review | primary workspace; blocked on owner review queue |
 | LeagueOS | existing | #154 CONFLICTING; #153/#173 REQUEST_CHANGES pending fix | KPFM tracking; 7 PRs merged this sprint (term-vs-post-ID, CI, schedule gen) |
 | pfm-project-management | existing | — | fleet roster (#219) updated each tick |
 | wiltba-station-of-blue-line | existing | PR #1 CANOPUS APPROVED, awaiting merge | feat/expand-station-1-and-add-stations-2-6 |
@@ -75,7 +75,7 @@ or repo has not yet been registered here, not that it does not exist.
 | repo | status | open work | notes |
 |---|---|---|---|
 | github-collaboration | existing | PR #8 CANOPUS APPROVED, awaiting merge | feat/assignment-poll-and-attribution-v2 |
-| instance-identification | existing | PR #54 npm OIDC migration | BLOCKED: Victor must enroll Trusted Publishing on npmjs.com |
+| instance-identification | existing | PR #54 npm OIDC migration | BLOCKED: owner must enroll Trusted Publishing on npmjs.com |
 
 ### GHORGS-OF
 
